@@ -17,5 +17,7 @@ Database: MySQL (Relational).
 ### How to Run:
 
 Database: Import the projektnode.sql file into your local MySQL server (e.g., via XAMPP).
+
 FrontEnd ( React ): npm run dev
+
 BackEnd ( Node ): node index.js
